@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 public class Fibonacci {
-    // Recursive method to compute the nth Fibonacci number
     public static long fib(int n) {
         if (n < 2) {
             return n;
